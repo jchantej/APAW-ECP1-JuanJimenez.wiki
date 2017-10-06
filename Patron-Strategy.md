@@ -1,4 +1,4 @@
-# Patron Strategy (Estrategia), [WiKi..](https://github.com/jchantej/APAW-ECP1-JuanJimenez/wiki/Patron-Strategy#patron-strategy-estrategia)
+# Patron Strategy (Estrategia)
 
 ## Definición
 >_Patrón que define un colección de algoritmos,a los cuales encapsula y los hace intercambiables. Permitiendo de esta manera que el algoritmo pueda variar independientemente de los clientes que lo utilicen, tomado de [Helm, Johnson and Vlissides]_
